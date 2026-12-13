@@ -4,9 +4,6 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev:frontend": "npm run dev --workspace=frontend",
-  "build:frontend": "npm run build --workspace=frontend",
-  "lint:frontend": "npm run lint --workspace=frontend",
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",

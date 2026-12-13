@@ -1,13 +1,19 @@
+
 {
   "name": "supportflow-ai",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs"
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI-powered customer support platform",
+  "workspaces": [
+    "frontend",
+    "backend",
+    "infrastructure"
+  ],
+  "engines": {
+     "node": "^24.0.0 || ^26.0.0"
+  },"scripts": {
+  "dev:frontend": "npm run dev --workspace=frontend",
+  "build:frontend": "npm run build --workspace=frontend",
+  "lint:frontend": "npm run lint --workspace=frontend"
+}
 }
